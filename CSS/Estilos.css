@@ -1,0 +1,8 @@
+h6, p {font-size: 35;
+    font-family:'Times New Roman', Times, serif;
+    color: #260d92 ;
+text-align: center;}
+body{background-color: rgb(48, 168, 154);}
+h6{text-decoration: underline;
+letter-spacing: 5;
+word-spacing: 10;}

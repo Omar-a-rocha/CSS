@@ -1,0 +1,14 @@
+#cabezera{font-family: 'Times New Roman', Times, serif;
+    color: blueviolet;
+text-decoration: underline;
+text-align: center;}
+
+#cuerpo{font-family: Verdana, Geneva, Tahoma, sans-serif;
+color: brown;
+font-size: large;
+font-weight: 800;
+text-align: justify;}
+
+#pie{color: black;
+text-align: left;
+font-weight: 700;}
